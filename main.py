@@ -223,8 +223,10 @@ def variant_e():
     cv.text("NIGHT SHIFT", 512, 168, 8, CREAM)
     owl(cv, 512, 565, 148, NAVY, CREAM, RED, RED)
     cv.text("OPERATOR 01", 512, 795, 8, RED)
-    cv.star4(300, 832, 14, CREAM)
-    cv.star4(724, 832, 14, CREAM)
+    # flanking stars sit OUTSIDE the text span (text runs x=252..772 at
+    # scale 8); stars inside that span overlapped the O and the 0.
+    cv.star4(212, 832, 14, CREAM)
+    cv.star4(812, 832, 14, CREAM)
     return cv
 
 
